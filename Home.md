@@ -1,22 +1,23 @@
-Practica 2 - Neteja i Validacio de Dades 
-Pol Casellas i Carles Rivas
+## # Practica 2 - Neteja i Validacio de Dades 
 
-Practica2.R - Codi en R de la practica
+## # Pol Casellas i Carles Rivas
 
-Practica2.Rmd - R Markdown de la practica
+**Practica2.R** - Codi en R de la practica
 
-Practica2.htmp - Informe html del R Markdown de la practica
+**Practica2.Rmd** - R Markdown de la practica
 
-Practica2.pdf - Exportació PDF del Informe html
+**Practica2.htmp** - Informe html del R Markdown de la practica
 
-train.csv - Dades origen de training
+**Practica2.pdf** - Exportació PDF del Informe html
 
-test.csv - Dades origen de test
+**train.csv** - Dades origen de training
 
-trainValidated.csv - Dades de training Validades
+**test.csv** - Dades origen de test
 
-testValidated.csv - Dades de test Validades
+**trainValidated.csv** - Dades de training Validades
 
-dadesValidated.csv - Dades integrades Validades
+**testValidated.csv** - Dades de test Validades
 
-testPrediction.csv - Predicció sobre les dades de test validades
+**dadesValidated.csv** - Dades integrades Validades
+
+**testPrediction.csv** - Predicció sobre les dades de test validades
